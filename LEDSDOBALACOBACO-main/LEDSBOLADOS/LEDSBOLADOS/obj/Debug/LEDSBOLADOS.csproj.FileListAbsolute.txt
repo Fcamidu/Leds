@@ -1,0 +1,10 @@
+C:\Users\torta\source\repos\LEDSBOLADOS\LEDSBOLADOS\bin\Debug\LEDSBOLADOS.exe.config
+C:\Users\torta\source\repos\LEDSBOLADOS\LEDSBOLADOS\bin\Debug\LEDSBOLADOS.exe
+C:\Users\torta\source\repos\LEDSBOLADOS\LEDSBOLADOS\bin\Debug\LEDSBOLADOS.pdb
+C:\Users\torta\source\repos\LEDSBOLADOS\LEDSBOLADOS\obj\Debug\LEDSBOLADOS.csproj.AssemblyReference.cache
+C:\Users\torta\source\repos\LEDSBOLADOS\LEDSBOLADOS\obj\Debug\LEDSBOLADOS.Form1.resources
+C:\Users\torta\source\repos\LEDSBOLADOS\LEDSBOLADOS\obj\Debug\LEDSBOLADOS.Properties.Resources.resources
+C:\Users\torta\source\repos\LEDSBOLADOS\LEDSBOLADOS\obj\Debug\LEDSBOLADOS.csproj.GenerateResource.cache
+C:\Users\torta\source\repos\LEDSBOLADOS\LEDSBOLADOS\obj\Debug\LEDSBOLADOS.csproj.CoreCompileInputs.cache
+C:\Users\torta\source\repos\LEDSBOLADOS\LEDSBOLADOS\obj\Debug\LEDSBOLADOS.exe
+C:\Users\torta\source\repos\LEDSBOLADOS\LEDSBOLADOS\obj\Debug\LEDSBOLADOS.pdb
